@@ -1,0 +1,3 @@
+# Welcome to the Bomb Tag wiki!
+
+This is a temporary page, please wait...
